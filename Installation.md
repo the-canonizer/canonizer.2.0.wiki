@@ -22,7 +22,17 @@ To contribute to the Canonizer Repo, User needs to install or Configure the Cano
 3. Now, all the dependencies and the Laravel packages are installed.
    - The composer should have created a .env file.
    - If the File is not created then copy the .env.example under the root directory of the Project.
-   - Update DB_HOST, DB_PORT, DB_USERNAME, DB_PASSWORD as per your local Database
+   - Open the .env file and Update DB_HOST, DB_PORT, DB_USERNAME, DB_PASSWORD as per your local DB Credentials.
    - Update DB_DATABASE=canonizer 
+4. Run _php artisan serve_ and now you can access the database at http://localhost:8000
 
+**Database Update:**
+ Now, the application is accessible but it doesn't have any data show. To update the database:
+* Go to the application root directory.
+* Change current directory to the **database** directory.
+* Run _mysql -u username -p canonizer < canonizer.sql_
+* The above command will prompt for the password. Enter the password.
 
+Now the application is installed successfully. 
+
+!!!! **Happy Canonizing** !!!!
