@@ -1,7 +1,7 @@
 Following are the tables (in no particular order) used in the Canonizer Database:
 
-| * S. No | * Table Name | * Status |
-| 1  | camp | active 
+| *S. No* | *Table Name* | *Status* |
+| 1       | camp         | active   |
 - topic
 - migrations
 - nick_name
