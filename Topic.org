@@ -1,0 +1,21 @@
+**Title Of The Table:** topic
+
+**Description:** Topic table stores the subject which users want to discuss.
+
+Table Structure:
+
+| *S. No.* | *Column Name* | *Type*     | *Significance* |
+| 1      | Id          | Unsigned | Primary Key |
+| 2      | namespace   | Medium Text | For Customized Organization URL's |
+| 3      | language    | Medium Text |  | 
+| 4      | topic_num   | Big Integer | Topic Number used by other tables (camp, thread etc) for conversations. |
+| 5      | note        | Medium Text |  |
+| 6      | submit_time | Big Integer | Time when the user submits the topic. |
+| 7      | submitter_nick_id   | Big Integer | Nick Name ID of the User. |
+| 8      | go_live_time | Integer | Time when the topic goes live in the Application without being Objected by any other user. |
+| 9      | objector_nick_id | Big Integer | Objector Nick Name ID. Objector can object the topic submitted by any user. |
+| 10    | object_time | Integer | Time when user objects against any topic. |
+| 11     | object_reason | Medium Text | Reason behind raising an objection. |
+| 12      | proposed      | Integer |  |
+| 13      | replacement   | Integer |  |
+| 14     | topic_name  | Medium Text | Title of the Topic |
