@@ -4,4 +4,4 @@
 
 **Table Structure:**
 
-| *S.NO.* | *Column Name* | *Type* | *Comments* |
+| *S. No* | *Column Name* | *Status* | *Page Link*   |
