@@ -4,4 +4,5 @@
 
 **Table Structure:**
 
-| *S. No* | *Column Name* | *Status* | *Page Link*   |
+| *S. No* | *Column Name* | *Type* | *Comments*   |
+| 1 | id | Unsgined | Primary Key |
