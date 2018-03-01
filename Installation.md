@@ -2,7 +2,27 @@ To contribute to the Canonizer Repo, User needs to install or Configure the Cano
 
 **Prerequisites:**
 
-* User needs to install Laravel 5+ as Canonizer builds on Laravel framework.
+* User must have [**PHP**](http://php.net/manual/en/install.php) 5.6 or later.
+* User needs to install [**Composer**](https://getcomposer.org/doc/00-intro.md) on their local machines.
+* User needs to install [**Laravel**](https://laravel.com/docs/5.6/installation) 5+ as Canonizer builds on [**Laravel**](https://laravel.com/docs/5.6/installation) framework.
 * User needs to install [**git**](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) on their local machines.
-* User needs to install [Composer](https://getcomposer.org/doc/00-intro.md) on their local machines.
-* User must have [PHP](http://php.net/manual/en/install.php) 5.6 or later.
+* User needs to install [**MySQL**](https://dev.mysql.com/doc/refman/5.7/en/installing.html) Database on their local machines.
+
+**Create Database:**
+* Login to MySQL Instance either using the command line or any other tool like (MySQL Workbench or PHPMyAdmin).
+* Create a new database as 'canonizer'.
+* Create a new user for the **canonizer** database and assign all the grants of the new user to the canonizer database. This step is **optional** but it is always better not to use **root** user to access the application database.
+
+**Installation:**
+
+1. Clone the Canonizer Project
+   - Command: git clone https://github.com/the-canonizer/canonizer.2.0.git
+2. Run: _composer update_ 
+   - **Note**: If you are using Unix based OS, do not use **sudo** to run the composer update command
+3. Now, all the dependencies and the Laravel packages are installed.
+   - The composer should have created a .env file.
+   - If the File is not created then copy the .env.example under the root directory of the Project.
+   - Update DB_HOST, DB_PORT, DB_USERNAME, DB_PASSWORD as per your local Database
+   - Update DB_DATABASE=canonizer 
+
+
