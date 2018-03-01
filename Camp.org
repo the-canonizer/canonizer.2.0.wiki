@@ -1,0 +1,23 @@
+*Title Of The Table:* Camp
+
+*Description:* Topic table stores the subject which users want to discuss.
+
+*Table Structure*:
+
+| *S. No.* | *Column Name* | *Type* | *Significance* |
+| 1        | Id          | Unsigned | Primary Key |
+| 2      | topic_num   | Big Integer | Topic Number From Topic Table |
+| 3      | parent_camp_num | BiG Integer | Parent Camp ID | 
+| 4      | key_words | Medium Text |  |
+| 5      | language | Medium Text |  |
+| 6      | camp_num | Big Integer | Camp ID of the Camp associated with the Topic |
+| 7      | note | Medium Text | Camp Description |
+| 8      | submit_time | Big Integer | Time when the user submits the Camp. |
+| 9      | submitter_nick_id   | Big Integer | Nick Name ID of the User. |
+| 10     | go_live_time | Integer | Time when the camp goes live in the Application without being Objected by any other user. |
+| 11     | objector_nick_id | Big Integer | Objector Nick Name ID. Objector can object the camp submitted by any user. |
+| 12     | object_time | Integer | Time when user objects against any topic. |
+| 13     | object_reason | Medium Text | Reason behind raising an objection. |
+| 14     | proposed      | Integer |  |
+| 15     | replacement   | Integer |  |
+| 16     | title  | Medium Text | Title of the Camp |
