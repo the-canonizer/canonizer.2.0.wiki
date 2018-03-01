@@ -8,10 +8,9 @@ Following are the tables (in no particular order) used in the Canonizer Database
 | 5       | open_social_link | In Use | [[Open Social Link]] |
 | 6       | person       | In Use   | [[Person]]    |
 | 7       | post         | In Use   | [[Post]]      |
-| 8       | post_obsolete| Not Used | Used in Canonizer 1.0 |
+| 8       | post_obsolete| Not In Use | Used in Canonizer 1.0 |
 | 9       | statement    | In Use   | [[Statement]] |
 | 10      | support      | In Use   | [[Support]]   |
-
-- thread
-- thread_obsolete (Used in Canonizer 1.0)
-- user_roles
+| 11      | thread       | In Use   | [[Thread]]    |
+| 12      | thread_obsolete | Not In Use | Used in Canonizer 1.0 | 
+| 13      | user_roles   | Not In Use | |
