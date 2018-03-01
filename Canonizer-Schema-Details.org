@@ -1,10 +1,10 @@
 Following are the tables (in no particular order) used in the Canonizer Database:
 
-| *S. No* | *Table Name* | *Status* | Link      |
-| 1       | camp         | active   | [[camp]]  |
-| 2       | topic        | active   | [[topic]] |
-- migrations
-- nick_name
+| *S. No* | *Table Name* | *Status* | *Link* To Page|
+| 1       | camp         | In Use   | [[Camp]]      |
+| 2       | topic        | In Use   | [[Topic]]     |
+| 3       | migrations   | N/A      | Used to store the information of Laravel DB Migrations. Not used in application|
+- nick_name 
 - open_social_link
 - person
 - post
