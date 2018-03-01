@@ -4,5 +4,6 @@
 
 Table Structure:
 
-| *S. No* | *Column Name* | *Type* | *Comments*   |
-| 1 | id | Unsgined | Primary Key |
+| *S. No* | *Table Name* | *Status* | *Page Link*   |
+| 1       | camp         | In Use   | [[Camp]]      |
+| 2       | topic        | In Use   | [[Topic]]     |
