@@ -1,8 +1,8 @@
 Following are the tables (in no particular order) used in the Canonizer Database:
 
-| *S. No* | *Table Name* | *Status* |
-| 1       | camp         | active   |
-- topic
+| *S. No* | *Table Name* | *Status* | Link      |
+| 1       | camp         | active   | [[camp]]  |
+| 2       | topic        | active   | [[topic]] |
 - migrations
 - nick_name
 - open_social_link
