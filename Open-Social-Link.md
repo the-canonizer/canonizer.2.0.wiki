@@ -1,0 +1,1 @@
+This Section explains the Open Social Link table
