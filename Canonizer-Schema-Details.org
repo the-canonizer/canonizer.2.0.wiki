@@ -4,13 +4,14 @@ Following are the tables (in no particular order) used in the Canonizer Database
 | 1       | camp         | In Use   | [[Camp]]      |
 | 2       | topic        | In Use   | [[Topic]]     |
 | 3       | migrations   | In Use   | Used to store the information of Laravel DB Migrations|
-- nick_name 
-- open_social_link
-- person
-- post
-- post_obsolete (Used in Canonizer 1.0)
-- statement
-- support
+| 4       | nick_name    | In Use   | [[Nick Name]] |
+| 5       | open_social_link | In Use | [[Open Social Link]] |
+| 6       | person       | In Use   | [[Person]]    |
+| 7       | post         | In Use   | [[Post]]      |
+| 8       | post_obsolete| Not Used | Used in Canonizer 1.0 |
+| 9       | statement    | In Use   | [[Statement]] |
+| 10      | support      | In Use   | [[Support]]   |
+
 - thread
 - thread_obsolete (Used in Canonizer 1.0)
 - user_roles
