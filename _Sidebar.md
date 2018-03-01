@@ -1,6 +1,8 @@
 * [[Home]]
 * [[Introduction]]
 * [[Getting Started]]
+    - [[Prerequisites]]
+    - [[Installation]]
 * [[Canonizer DB Model]]
     - [[Canonizer Schema Details]] 
         - [[Topic]]
