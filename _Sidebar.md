@@ -3,3 +3,4 @@
     - [[Canonizer Schema Details]] 
         - [[Camp]]
         - [[Topic]]
+        - [[Nick Name]]
