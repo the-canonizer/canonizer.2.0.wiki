@@ -1,0 +1,1 @@
+Canonizer Schema Details
