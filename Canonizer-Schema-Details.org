@@ -1,1 +1,15 @@
-Canonizer Schema Details
+Following are the tables (in no particular order) used in the Canonizer Database:
+
+* camp
+* topic
+* migrations
+* nick_name
+* open_social_link
+* person
+* post
+* post_obsolete (Used in Canonizer 1.0)
+* statement
+* support
+* thread
+* thread_obsolete (Used in Canonizer 1.0)
+* user_roles
