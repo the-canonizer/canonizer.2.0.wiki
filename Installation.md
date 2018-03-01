@@ -33,6 +33,6 @@ To contribute to the Canonizer Repo, User needs to install or Configure the Cano
 * Run _mysql -u username -p canonizer < canonizer.sql_
 * The above command will prompt for the password. Enter the password.
 
-Now the application is installed successfully. 
+The application is installed **successfully**. 
 
 !!!! **Happy Canonizing** !!!!
