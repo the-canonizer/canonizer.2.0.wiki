@@ -1,8 +1,8 @@
-**Title Of The Table:** topic
+*Title Of The Table:* topic
 
-**Description:** Topic table stores the subject which users want to discuss.
+*Description:* Topic table stores the subject which users want to discuss.
 
-Table Structure:
+*Table Structure*:
 
 | *S. No.* | *Column Name* | *Type*     | *Significance* |
 | 1      | Id          | Unsigned | Primary Key |
