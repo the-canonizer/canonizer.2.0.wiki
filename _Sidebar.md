@@ -1,2 +1,2 @@
-[[Home]]
-[[Canonizer DB Model]]
+* [[Home]]
+* [[Canonizer DB Model]]
