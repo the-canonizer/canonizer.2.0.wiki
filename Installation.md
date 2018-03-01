@@ -16,7 +16,7 @@ To contribute to the Canonizer Repo, User needs to install or Configure the Cano
 **Installation:**
 
 1. Clone the Canonizer Project
-   - Command: git clone https://github.com/the-canonizer/canonizer.2.0.git
+   - Command: _git clone https://github.com/the-canonizer/canonizer.2.0.git_
 2. Run: _composer update_ 
    - **Note**: If you are using Unix based OS, do not use **sudo** to run the composer update command
 3. Now, all the dependencies and the Laravel packages are installed.
