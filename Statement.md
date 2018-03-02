@@ -1,1 +1,0 @@
-This Section Explains the statement table

@@ -1,0 +1,21 @@
+*Title Of The Table:* statement
+
+*Description:* statement stores the Users (POV) point of View for Camps and Topics.
+
+*Table Structure:*
+
+| *S.No.* | *Column Name* | *Type* | *Significance* |
+| 1       | id | Integer | Statement ID |
+| 2       | value | Text | Stores the user's point view regarding Topics and Camps |
+| 3       | topic_num | Text | Topic Number from the Topic's table |
+| 4       | camp_num | Text | Camp Number (related to topic) from the Camp's Table |
+| 5       | note | Medium Text | Additional information that user enters while submitting a statement |
+| 6       | submit_time | Integer | Unix timestamp when the statement is recorded |
+| 7       | submitter_nick_id | Big Integer | Nick Name of the user who submitted the statement |
+| 8       | go_live_time | Integer | Time when the statement goes live in the Application without being objected by any other user. |
+| 9       | objector_nick_id | Big Integer | Objector Nick Name ID. Objector can object the statement submitted by any user. |
+| 10      | object_time | Integer | Time when user objects against any statement. |
+| 11      | object_reason | Medium Text | Reason behind raising an objection. |
+| 12      | proposed | Integer | |
+| 13      | replacement | Big Integer | |
+| 14      | language | Medium Text | | 
