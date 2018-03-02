@@ -8,7 +8,8 @@
         - [[Nick Name]]
         - [[Open Social Link]]
         - [[Person]]
-        - [[Post]]
         - [[Statement]]
         - [[Support]]
         - [[Thread]]
+        - [[Post]]
+
