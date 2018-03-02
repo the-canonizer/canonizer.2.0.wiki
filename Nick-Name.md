@@ -1,1 +1,0 @@
-This page explains the Nick Name table
