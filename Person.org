@@ -1,0 +1,26 @@
+*Title Of The Table:* person
+
+*Description:* Person table has the information about the user. This table also stores the personal information of the user like email, first_name, last_name, address, postal code etc. Offcourse some of the fields are optional :)
+
+*Table Structure:*
+
+| *S.No.* | *Column Name* | *Type* | *Significance* |
+| 1       | id | Integer | Person ID also the Primary Key of the table |
+| 2       | first_name | Medium Text | First Name of the User |
+| 3       | middle_name | Medium Text | Middle Name of the User |
+| 4       | last_name | Medium Text | Last Name of the User |
+| 5       | email | Medium Text | Email ID of the User |
+| 6       | password | Medium Text | Encrypted Password of the User |
+| 7       | address_1 | Var Char | User's Address | 
+| 8       | address_2 | Var Char | User's Address |
+| 9       | city | Var Char | City Where user lives |
+| 10      | state | Var Char |  |
+| 11      | postal_code | Var Char | |
+| 12      | country | Var Char | |
+| 13      | update_time | Integer | Unix timestamp when the user's information is updated. |
+| 14      | join_time | Integer | Unix timestamp when user signed up in the Canonizer Application |
+| 15      | language | Medium Text | |
+| 16      | birthday | Date | Birthdate of the User |
+| 17      | gender | Integer | User's Gender |
+| 18      | private_flags | Enumerated | |
+| 19      | remember_token | Var Char | Login token |  
