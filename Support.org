@@ -1,0 +1,17 @@
+*Title Of The Table:* support
+
+*Description:* support table stores the users choice and order of supporting a camp.
+
+*Table Structure:*
+
+
+| *S.No.* | *Column Name* | *Type* | *Significance* |
+| 1       | id | Integer | Primary Key of the table |
+| 2       | nick_id | Integer | Nickname id of the User. |
+| 3       | topic_num | Integer | Topic Number supported by User. |
+| 4       | camp_num | Integer | Camp Number supported by the User. |
+| 5       | delegate_nick_name_id | Integer | Nickname id of the Delegated User. |
+| 6       | start | Integer | Unix Timestamp when User starts supported the Camp. |
+| 7       | end | Integer | Unix Timestamp when User end supported the Camp. |
+| 8       | flags | Tiny Integer | |
+| 9       | support_order | Integer | Order in which user supported the camp. |
