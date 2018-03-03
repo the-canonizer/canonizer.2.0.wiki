@@ -1,0 +1,16 @@
+*Title Of The Table:* thread
+
+*Description:* Thread is basically the Forum where user discusses their views on a particular Camp forum and topic forum.
+
+*Table Structure:*
+
+| S. No. | *Column Name* | *Type* | *Significance* |
+| 1      | id | Integer | Primary Key and id of the thread used in other tables. |
+| 2      | nick_id | Nickname id of the User. |
+| 3      | camp_num | Integer | Camp number from camp table. |
+| 4      | title | VarChar | Title of the thread. |
+| 5      | body | Text | Body of the Thread |
+| 6      | submit_time | TimeStamp | Time when the user submits the thread. |
+| 8      | update_time | Timestamp | Time when the user updates the thread. |
+| 9      | topic_id | Integer | Topic Id from the Topic table. |
+
