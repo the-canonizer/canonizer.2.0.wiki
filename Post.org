@@ -1,0 +1,13 @@
+*Title Of The Table:* post
+
+*Description:* post is the table where the user posts their replies to the threads. It is connected to the thread table by the id of the thread.
+
+*Table Structure:*
+
+| *S. No.* | *Column Name* | *Type* | *Significance* |
+| 1        | id | Integer | Primary Key and Id of the posts. |
+| 2        | nick_id | Integer | Nickname id of the User. |
+| 3        | c_thread_id | Integer | Id of the thread from the thread table. |
+| 4        | body | Text | Body of the posts connected to the threads. |
+| 5        | submit_time | Integer | Time when the user submits the reply. |
+| 6        | update_time | Integer | Time when the user updates the reply. |
