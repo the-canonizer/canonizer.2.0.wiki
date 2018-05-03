@@ -1,6 +1,6 @@
 # Configure the Testing Framework
 
-Ok, so you are here, Assuming that you already cloned the canonizer.2.0 git repository and also you have your branch checked out.
+Ok, so you are here, Assuming that you already cloned the canonizer.2.0 git repository and also you have your own branch checked out.
 
 Under the root directory, there is a folder selenium_tests. 
 
