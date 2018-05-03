@@ -18,4 +18,5 @@
     - [[Python pip3 installation]]
     - [[Python Virtual ENV Installation]]
     - [[Selenium Driver Installation]]
+    - [[Browser Drivers Download]]
 
