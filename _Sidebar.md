@@ -19,4 +19,5 @@
     - [[Python Virtual ENV Installation]]
     - [[Selenium Driver Installation]]
     - [[Browser Drivers Download]]
+    - [[Getting Started]]
 
