@@ -9,3 +9,5 @@ The solution for this problem is to create a virtual environment, a self-contain
 To Install install virtualenv using pip3
 
 `sudo pip3 install virtualenv`
+
+And on Windows simply use `pip3 install virtualenv`
