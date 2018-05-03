@@ -14,4 +14,5 @@
         - [[Post]]
 * [[Selenium Framework]]
     - [[PreRequisites]]
+    - [[Python3 Installation]]
 
