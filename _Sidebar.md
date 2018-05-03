@@ -15,6 +15,7 @@
 * [[Selenium Framework]]
     - [[PreRequisites]]
     - [[Python3 Installation]]
+    - [[Python Virtual ENV Installation]]
     - [[pip3 installation]]
     - [[Selenium Driver Installation]]
 
