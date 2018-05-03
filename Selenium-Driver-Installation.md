@@ -8,3 +8,7 @@ This Section explains how to install Python Selenium bindings in all Operating s
 `pip3.6 install selenium`
 
 If there is only one version of Python i.e. Python 3.6 is installed in that case `pip install selenium` will work.
+
+For Linux and Mac OS
+
+`sudo pip3.6 install selenium`
