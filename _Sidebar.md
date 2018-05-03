@@ -16,4 +16,5 @@
     - [[PreRequisites]]
     - [[Python3 Installation]]
     - [[pip3 installation]]
+    - [[Selenium Driver Installation]]
 
