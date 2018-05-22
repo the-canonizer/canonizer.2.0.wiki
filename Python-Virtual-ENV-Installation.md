@@ -10,4 +10,4 @@ To Install install virtualenv using pip3
 
 `sudo pip3 install virtualenv`
 
-And on Windows simply use `pip3 install virtualenv`
+And on Windows, start a command prompt with 'run as administrator' and simply use `pip3 install virtualenv`
