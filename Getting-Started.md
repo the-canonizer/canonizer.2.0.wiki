@@ -16,6 +16,7 @@ If you want, please download for windows under the same folder.
 
 * Activate the Virtual Environment `testEnv\Scripts\activate`.
 
+---------------------------
 * Open the Project folder in any of your favorite IDE's. (PyCharm Recommended)
 * Now you are ready to run the tests.
 * Execute main.py python program, It executes the test cases.
