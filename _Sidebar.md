@@ -20,4 +20,5 @@
     - [[Selenium Driver Installation]]
     - [[Browser Drivers Download]]
     - [[Getting Started]]
+    - [[Files Structure]]
 
